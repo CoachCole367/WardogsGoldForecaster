@@ -6087,6 +6087,11 @@
           "horizon": 6,
           "actualPrice": 354315,
           "observedAt": "2026-12-11T15:23:12.501Z"
+        },
+        {
+          "horizon": 7,
+          "actualPrice": 394128,
+          "observedAt": "2026-12-12T14:55:04.590Z"
         }
       ]
     },
@@ -6487,6 +6492,11 @@
           "horizon": 5,
           "actualPrice": 354315,
           "observedAt": "2026-12-11T15:23:12.501Z"
+        },
+        {
+          "horizon": 6,
+          "actualPrice": 394128,
+          "observedAt": "2026-12-12T14:55:04.590Z"
         }
       ]
     },
@@ -6882,6 +6892,11 @@
           "horizon": 4,
           "actualPrice": 354315,
           "observedAt": "2026-12-11T15:23:12.501Z"
+        },
+        {
+          "horizon": 5,
+          "actualPrice": 394128,
+          "observedAt": "2026-12-12T14:55:04.590Z"
         }
       ]
     },
@@ -7272,6 +7287,11 @@
           "horizon": 3,
           "actualPrice": 354315,
           "observedAt": "2026-12-11T15:23:12.501Z"
+        },
+        {
+          "horizon": 4,
+          "actualPrice": 394128,
+          "observedAt": "2026-12-12T14:55:04.590Z"
         }
       ]
     },
@@ -7657,6 +7677,11 @@
           "horizon": 2,
           "actualPrice": 354315,
           "observedAt": "2026-12-11T15:23:12.501Z"
+        },
+        {
+          "horizon": 3,
+          "actualPrice": 394128,
+          "observedAt": "2026-12-12T14:55:04.590Z"
         }
       ]
     },
@@ -8037,6 +8062,11 @@
           "horizon": 1,
           "actualPrice": 354315,
           "observedAt": "2026-12-11T15:23:12.501Z"
+        },
+        {
+          "horizon": 2,
+          "actualPrice": 394128,
+          "observedAt": "2026-12-12T14:55:04.590Z"
         }
       ]
     },
@@ -8407,6 +8437,386 @@
               "coverageSamples": 43,
               "modelMAPE": 1.0797383727386445,
               "baselineMAPE": 1.006858031192514
+            }
+          ],
+          "level": 0.95
+        }
+      },
+      "outcomes": [
+        {
+          "horizon": 1,
+          "actualPrice": 394128,
+          "observedAt": "2026-12-12T14:55:04.590Z"
+        }
+      ]
+    },
+    {
+      "origin": "2026-12-12",
+      "issuedAt": "2026-12-12T14:55:04.590Z",
+      "modelVersion": "momentum-season-v2",
+      "calibrationVersion": "replay-bias-v2",
+      "baselinePrice": 394128,
+      "forecasts": {
+        "80": {
+          "rows": [
+            {
+              "date": "2026-12-13",
+              "price": 389006,
+              "rawPrice": 396120,
+              "low": 283104,
+              "high": 481215,
+              "cheaper": 57,
+              "samples": 91,
+              "calibration": {
+                "backtestSamples": 1,
+                "liveSamples": 20,
+                "replaySamples": 70,
+                "liveWeight": 0.35714285714285715,
+                "replayWeight": 0.625,
+                "biasAdjustment": -0.017959770782432605
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "price": 378740,
+              "rawPrice": 398305,
+              "low": 224590,
+              "high": 525124,
+              "cheaper": 53,
+              "samples": 88,
+              "calibration": {
+                "backtestSamples": 1,
+                "liveSamples": 19,
+                "replaySamples": 68,
+                "liveWeight": 0.35185185185185186,
+                "replayWeight": 0.6296296296296297,
+                "biasAdjustment": -0.049119476010674235
+              }
+            },
+            {
+              "date": "2026-12-15",
+              "price": 366857,
+              "rawPrice": 397446,
+              "low": 205698,
+              "high": 527017,
+              "cheaper": 66,
+              "samples": 85,
+              "calibration": {
+                "backtestSamples": 1,
+                "liveSamples": 18,
+                "replaySamples": 66,
+                "liveWeight": 0.34615384615384615,
+                "replayWeight": 0.6346153846153846,
+                "biasAdjustment": -0.07696417330435223
+              }
+            },
+            {
+              "date": "2026-12-16",
+              "price": 345711,
+              "rawPrice": 387873,
+              "low": 172676,
+              "high": 537290,
+              "cheaper": 69,
+              "samples": 82,
+              "calibration": {
+                "backtestSamples": 1,
+                "liveSamples": 17,
+                "replaySamples": 64,
+                "liveWeight": 0.34,
+                "replayWeight": 0.64,
+                "biasAdjustment": -0.10870016931027648
+              }
+            },
+            {
+              "date": "2026-12-17",
+              "price": 315526,
+              "rawPrice": 384229,
+              "low": 165932,
+              "high": 524705,
+              "cheaper": 74,
+              "samples": 79,
+              "calibration": {
+                "backtestSamples": 1,
+                "liveSamples": 16,
+                "replaySamples": 62,
+                "liveWeight": 0.3333333333333333,
+                "replayWeight": 0.6458333333333334,
+                "biasAdjustment": -0.1788083136383729
+              }
+            },
+            {
+              "date": "2026-12-18",
+              "price": 306583,
+              "rawPrice": 375767,
+              "low": 149887,
+              "high": 432298,
+              "cheaper": 80,
+              "samples": 76,
+              "calibration": {
+                "backtestSamples": 1,
+                "liveSamples": 15,
+                "replaySamples": 60,
+                "liveWeight": 0.32608695652173914,
+                "replayWeight": 0.6521739130434783,
+                "biasAdjustment": -0.1841142302876062
+              }
+            },
+            {
+              "date": "2026-12-19",
+              "price": 298032,
+              "rawPrice": 370525,
+              "low": 120866,
+              "high": 442792,
+              "cheaper": 87,
+              "samples": 73,
+              "calibration": {
+                "backtestSamples": 1,
+                "liveSamples": 14,
+                "replaySamples": 58,
+                "liveWeight": 0.3181818181818182,
+                "replayWeight": 0.6590909090909091,
+                "biasAdjustment": -0.19564887050296353
+              }
+            }
+          ],
+          "validation": [
+            {
+              "horizon": 1,
+              "samples": 78,
+              "coverage": 0.8382352941176471,
+              "coverageSamples": 68,
+              "modelMAPE": 0.20619800643972036,
+              "baselineMAPE": 0.1986599167179841
+            },
+            {
+              "horizon": 2,
+              "samples": 75,
+              "coverage": 0.84375,
+              "coverageSamples": 64,
+              "modelMAPE": 0.3638934065392487,
+              "baselineMAPE": 0.35628578404071387
+            },
+            {
+              "horizon": 3,
+              "samples": 72,
+              "coverage": 0.8833333333333333,
+              "coverageSamples": 60,
+              "modelMAPE": 0.4974343572639086,
+              "baselineMAPE": 0.4894437220332661
+            },
+            {
+              "horizon": 4,
+              "samples": 69,
+              "coverage": 0.8392857142857143,
+              "coverageSamples": 56,
+              "modelMAPE": 0.6435166780676722,
+              "baselineMAPE": 0.6271628581007659
+            },
+            {
+              "horizon": 5,
+              "samples": 66,
+              "coverage": 0.8653846153846154,
+              "coverageSamples": 52,
+              "modelMAPE": 0.8085840457023986,
+              "baselineMAPE": 0.7783777997538478
+            },
+            {
+              "horizon": 6,
+              "samples": 63,
+              "coverage": 0.8333333333333334,
+              "coverageSamples": 48,
+              "modelMAPE": 0.9323868831433987,
+              "baselineMAPE": 0.8940757082527873
+            },
+            {
+              "horizon": 7,
+              "samples": 60,
+              "coverage": 0.8181818181818182,
+              "coverageSamples": 44,
+              "modelMAPE": 1.0650657653043958,
+              "baselineMAPE": 0.9936528481843776
+            }
+          ],
+          "level": 0.8
+        },
+        "95": {
+          "rows": [
+            {
+              "date": "2026-12-13",
+              "price": 389006,
+              "rawPrice": 396120,
+              "low": 226773,
+              "high": 633829,
+              "cheaper": 57,
+              "samples": 91,
+              "calibration": {
+                "backtestSamples": 1,
+                "liveSamples": 20,
+                "replaySamples": 70,
+                "liveWeight": 0.35714285714285715,
+                "replayWeight": 0.625,
+                "biasAdjustment": -0.017959770782432605
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "price": 378740,
+              "rawPrice": 398305,
+              "low": 170014,
+              "high": 830560,
+              "cheaper": 53,
+              "samples": 88,
+              "calibration": {
+                "backtestSamples": 1,
+                "liveSamples": 19,
+                "replaySamples": 68,
+                "liveWeight": 0.35185185185185186,
+                "replayWeight": 0.6296296296296297,
+                "biasAdjustment": -0.049119476010674235
+              }
+            },
+            {
+              "date": "2026-12-15",
+              "price": 366857,
+              "rawPrice": 397446,
+              "low": 92063,
+              "high": 670865,
+              "cheaper": 66,
+              "samples": 85,
+              "calibration": {
+                "backtestSamples": 1,
+                "liveSamples": 18,
+                "replaySamples": 66,
+                "liveWeight": 0.34615384615384615,
+                "replayWeight": 0.6346153846153846,
+                "biasAdjustment": -0.07696417330435223
+              }
+            },
+            {
+              "date": "2026-12-16",
+              "price": 345711,
+              "rawPrice": 387873,
+              "low": 79057,
+              "high": 677080,
+              "cheaper": 69,
+              "samples": 82,
+              "calibration": {
+                "backtestSamples": 1,
+                "liveSamples": 17,
+                "replaySamples": 64,
+                "liveWeight": 0.34,
+                "replayWeight": 0.64,
+                "biasAdjustment": -0.10870016931027648
+              }
+            },
+            {
+              "date": "2026-12-17",
+              "price": 315526,
+              "rawPrice": 384229,
+              "low": 80645,
+              "high": 599720,
+              "cheaper": 74,
+              "samples": 79,
+              "calibration": {
+                "backtestSamples": 1,
+                "liveSamples": 16,
+                "replaySamples": 62,
+                "liveWeight": 0.3333333333333333,
+                "replayWeight": 0.6458333333333334,
+                "biasAdjustment": -0.1788083136383729
+              }
+            },
+            {
+              "date": "2026-12-18",
+              "price": 306583,
+              "rawPrice": 375767,
+              "low": 77128,
+              "high": 526859,
+              "cheaper": 80,
+              "samples": 76,
+              "calibration": {
+                "backtestSamples": 1,
+                "liveSamples": 15,
+                "replaySamples": 60,
+                "liveWeight": 0.32608695652173914,
+                "replayWeight": 0.6521739130434783,
+                "biasAdjustment": -0.1841142302876062
+              }
+            },
+            {
+              "date": "2026-12-19",
+              "price": 298032,
+              "rawPrice": 370525,
+              "low": 76116,
+              "high": 553466,
+              "cheaper": 87,
+              "samples": 73,
+              "calibration": {
+                "backtestSamples": 1,
+                "liveSamples": 14,
+                "replaySamples": 58,
+                "liveWeight": 0.3181818181818182,
+                "replayWeight": 0.6590909090909091,
+                "biasAdjustment": -0.19564887050296353
+              }
+            }
+          ],
+          "validation": [
+            {
+              "horizon": 1,
+              "samples": 78,
+              "coverage": 0.9558823529411765,
+              "coverageSamples": 68,
+              "modelMAPE": 0.20619800643972036,
+              "baselineMAPE": 0.1986599167179841
+            },
+            {
+              "horizon": 2,
+              "samples": 75,
+              "coverage": 0.984375,
+              "coverageSamples": 64,
+              "modelMAPE": 0.3638934065392487,
+              "baselineMAPE": 0.35628578404071387
+            },
+            {
+              "horizon": 3,
+              "samples": 72,
+              "coverage": 0.9666666666666667,
+              "coverageSamples": 60,
+              "modelMAPE": 0.4974343572639086,
+              "baselineMAPE": 0.4894437220332661
+            },
+            {
+              "horizon": 4,
+              "samples": 69,
+              "coverage": 0.9821428571428571,
+              "coverageSamples": 56,
+              "modelMAPE": 0.6435166780676722,
+              "baselineMAPE": 0.6271628581007659
+            },
+            {
+              "horizon": 5,
+              "samples": 66,
+              "coverage": 0.9615384615384616,
+              "coverageSamples": 52,
+              "modelMAPE": 0.8085840457023986,
+              "baselineMAPE": 0.7783777997538478
+            },
+            {
+              "horizon": 6,
+              "samples": 63,
+              "coverage": 0.9166666666666666,
+              "coverageSamples": 48,
+              "modelMAPE": 0.9323868831433987,
+              "baselineMAPE": 0.8940757082527873
+            },
+            {
+              "horizon": 7,
+              "samples": 60,
+              "coverage": 0.8863636363636364,
+              "coverageSamples": 44,
+              "modelMAPE": 1.0650657653043958,
+              "baselineMAPE": 0.9936528481843776
             }
           ],
           "level": 0.95
