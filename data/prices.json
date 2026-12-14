@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T13:35:58.601Z",
+  "checkedAt": "2026-12-14T14:29:35.053Z",
   "sources": [
     {
       "url": "https://wardogstats.app/gold",
@@ -9,7 +9,7 @@
     {
       "url": "https://wardogs.tools/gold",
       "ok": true,
-      "latest": "2026-12-13"
+      "latest": "2026-12-14"
     }
   ],
   "warnings": [],
@@ -487,6 +487,11 @@
     {
       "date": "2026-12-13",
       "price": 394128,
+      "source": "https://wardogs.tools/gold"
+    },
+    {
+      "date": "2026-12-14",
+      "price": 479912,
       "source": "https://wardogs.tools/gold"
     }
   ]
